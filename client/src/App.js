@@ -80,7 +80,7 @@ const Upload = {
 
 // ⚠️  Replace with your deployed contract address, or set REACT_APP_CONTRACT_ADDRESS in client/.env
 
-  const CONTRACT_ADDRESS = process.env.REACT_APP_CONTRACT_ADDRESS || "0x21D9B637E0204e7240e65d8fA461E6156d884A89";
+  const CONTRACT_ADDRESS = process.env.REACT_APP_CONTRACT_ADDRESS || "0x16ff50CC42d8EFBc0f8bC8148aB0B0ca52462b3b";
 
 /* ─── Toast system ──────────────────────────────────────────────── */
 let _toastId = 0;
